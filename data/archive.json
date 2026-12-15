@@ -209,6 +209,111 @@
               "driveId": "1GQsLf_i4tLpjgaLej7dUFLeEcWONAiTs"
             }
           ]
+        },
+        {
+          "id": "general-histology",
+          "name": "General Histology",
+          "code": "",
+          "lecturer": "عبد المنعم لبد",
+          "hours": 2,
+          "files": [
+            {
+              "id": "gh1",
+              "title": "شابتر 1: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1ZzJAQcMeQZJgICqkVraMBOiHEa23cW57"
+            },
+            {
+              "id": "gh2",
+              "title": "شابتر 2: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1zIVW9W5Mzz81rRm-IqPaM8Yg-0Q9NPut"
+            },
+            {
+              "id": "gh3",
+              "title": "شابتر 3: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1N-OAb5BUXVP8zgh6wVl-ryAdVlXLMfW4"
+            },
+            {
+              "id": "gh4",
+              "title": "شابتر 4: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1k5dUAwhrifqfvq3_L66LI6JzypMQG92o"
+            },
+            {
+              "id": "gh5",
+              "title": "شابتر 5: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1EBXLHnXFB_eXdQoRszLgYjMt15417zoM"
+            },
+            {
+              "id": "gh6",
+              "title": "شابتر 6: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1ZnYe2ZLdm937CtR-ffxu0qd7RSVjqISr"
+            },
+            {
+              "id": "gh7",
+              "title": "شابتر 7: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1G_k5thfbJAIC4To9ui1EYsg97zVcGbrE"
+            },
+            {
+              "id": "gh8",
+              "title": "شابتر 8: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1s1BEgReINR24WEH2tsXhchfjEX5NfQFm"
+            },
+            {
+              "id": "gh9",
+              "title": "شابتر 9: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1acC1tw-L4xn2my_KQ4iKAiaa6d0L4dBV"
+            },
+            {
+              "id": "gh10",
+              "title": "شابتر 10: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1eZLGzqsjFjZl96d5c_ngb-vh_bONYDhf"
+            },
+            {
+              "id": "gh11",
+              "title": "شابتر 11: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1Zyte3ioqSkyFLSkBFHGXrbCCo-tFTXVj"
+            },
+            {
+              "id": "gh12",
+              "title": "شابتر 12: General Histology",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-16",
+              "driveId": "1w2y3L_kmhUcbT6qolBb8PaW6a94YNFbM"
+            }
+          ]
         }
       ]
     },
