@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "أرشيف الدفعة",
+    "reportForm": "https://docs.google.com/forms/d/e/PUT_YOUR_FORM_ID/viewform"
+  },
+  "semesters": [
+    {
+      "id": "sem1",
+      "name": "الفصل الأول",
+      "subjects": [
+        {
+          "id": "oral-anatomy",
+          "name": "تشريح الفم والأسنان",
+          "code": "DENT 101",
+          "lecturer": "د. اسم المحاضر",
+          "hours": 3,
+          "files": [
+            {
+              "id": "f1",
+              "title": "محاضرة 1: مقدمة في تشريح الفم",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-10-05",
+              "driveId": "PUT_DRIVE_FILE_ID_1"
+            },
+            {
+              "id": "f2",
+              "title": "ملخص المحاضرة الأولى",
+              "category": "summaries",
+              "variant": "summary",
+              "date": "2026-10-08",
+              "driveId": "PUT_DRIVE_FILE_ID_2"
+            },
+            {
+              "id": "f3",
+              "title": "نموذج امتحان 2024",
+              "category": "exams",
+              "variant": "mobile",
+              "date": "2026-11-02",
+              "driveId": "PUT_DRIVE_FILE_ID_3"
+            }
+          ]
+        },
+        {
+          "id": "biochem",
+          "name": "الكيمياء الحيوية",
+          "code": "DENT 102",
+          "lecturer": "د. اسم المحاضر",
+          "hours": 2,
+          "files": [
+            {
+              "id": "f4",
+              "title": "تفريغ محاضرة الإنزيمات",
+              "category": "summaries",
+              "variant": "mobile",
+              "date": "2026-10-12",
+              "driveId": "PUT_DRIVE_FILE_ID_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2",
+      "name": "الفصل الثاني",
+      "subjects": [
+        {
+          "id": "histology",
+          "name": "علم الأنسجة الفموية",
+          "code": "DENT 201",
+          "lecturer": "د. اسم المحاضر",
+          "hours": 3,
+          "files": [
+            {
+              "id": "f5",
+              "title": "جدول العملي الأول: أنسجة الغدد اللعابية",
+              "category": "lab",
+              "variant": "print",
+              "date": "2027-02-10",
+              "driveId": "PUT_DRIVE_FILE_ID_5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
