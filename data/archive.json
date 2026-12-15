@@ -9,52 +9,75 @@
       "name": "الفصل الأول",
       "subjects": [
         {
-          "id": "oral-anatomy",
-          "name": "تشريح الفم والأسنان",
-          "code": "DENT 101",
-          "lecturer": "د. اسم المحاضر",
-          "hours": 3,
+          "id": "dental-materials-1",
+          "name": "Dental Materials 1",
+          "code": "",
+          "lecturer": "د. محمود المغني",
+          "hours": 1,
           "files": [
             {
-              "id": "f1",
-              "title": "محاضرة 1: مقدمة في تشريح الفم",
+              "id": "c1",
+              "title": "شابتر 1: مقدمة المساق وخطته",
               "category": "lectures",
               "variant": "print",
-              "date": "2026-10-05",
-              "driveId": "PUT_DRIVE_FILE_ID_1"
+              "date": "2026-12-15",
+              "driveId": "1NnLMNx9XDqPzDtHH9AaXUL1Vj60po69m"
             },
             {
-              "id": "f2",
-              "title": "ملخص المحاضرة الأولى",
-              "category": "summaries",
-              "variant": "summary",
-              "date": "2026-10-08",
-              "driveId": "PUT_DRIVE_FILE_ID_2"
+              "id": "c2",
+              "title": "شابتر 2: خصائص مواد الأسنان (الجزء 1)",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "19qMt5w65ADAcwcOFM2niCPvKYjjHKh83"
             },
             {
-              "id": "f3",
-              "title": "نموذج امتحان 2024",
-              "category": "exams",
-              "variant": "mobile",
-              "date": "2026-11-02",
-              "driveId": "PUT_DRIVE_FILE_ID_3"
-            }
-          ]
-        },
-        {
-          "id": "biochem",
-          "name": "الكيمياء الحيوية",
-          "code": "DENT 102",
-          "lecturer": "د. اسم المحاضر",
-          "hours": 2,
-          "files": [
+              "id": "c3",
+              "title": "شابتر 3: خصائص مواد الأسنان (الجزء 2)",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "1ZAzpjfMUcX7H15O_uPk0fxblmPR_xYxs"
+            },
             {
-              "id": "f4",
-              "title": "تفريغ محاضرة الإنزيمات",
-              "category": "summaries",
-              "variant": "mobile",
-              "date": "2026-10-12",
-              "driveId": "PUT_DRIVE_FILE_ID_4"
+              "id": "c4",
+              "title": "شابتر 4: مواد الجبس (Gypsum)",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "1QThrU1DOE3u8TPdFTjmLsizWhGU-CF3q"
+            },
+            {
+              "id": "c5",
+              "title": "شابتر 5: مواد التغليف (Investment)",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "1L270TXKX4qwCxTeiMVcIWmt0-VM3o0wA"
+            },
+            {
+              "id": "c6",
+              "title": "شابتر 6: مواد الطبعات (Impression)",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "19GERyW19BnHzMCGEzYlJh5sTsOdFqKqI"
+            },
+            {
+              "id": "c7",
+              "title": "شابتر 7: الشمع (Dental Waxes) نص",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "11nyXCdmBd6e64_F9H4pcF1pbNc7qFTGh"
+            },
+            {
+              "id": "c8",
+              "title": "شابتر 8: الشمع (Dental Waxes) شرائح",
+              "category": "lectures",
+              "variant": "print",
+              "date": "2026-12-15",
+              "driveId": "144wKAuZQ5qGRBRCUhU6bL3e-DlVeQCtX"
             }
           ]
         }
@@ -63,25 +86,7 @@
     {
       "id": "sem2",
       "name": "الفصل الثاني",
-      "subjects": [
-        {
-          "id": "histology",
-          "name": "علم الأنسجة الفموية",
-          "code": "DENT 201",
-          "lecturer": "د. اسم المحاضر",
-          "hours": 3,
-          "files": [
-            {
-              "id": "f5",
-              "title": "جدول العملي الأول: أنسجة الغدد اللعابية",
-              "category": "lab",
-              "variant": "print",
-              "date": "2027-02-10",
-              "driveId": "PUT_DRIVE_FILE_ID_5"
-            }
-          ]
-        }
-      ]
+      "subjects": []
     }
   ]
 }
