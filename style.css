@@ -1,31 +1,143 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>أرشيف الدفعة</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="topbar">
-    <a href="#/" class="brand" id="brand">أرشيف الدفعة</a>
-    <a href="#/" class="nav-link">الرئيسية</a>
-  </header>
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1d2330;
+  --muted: #6b7280;
+  --brand: #0f766e;
+  --brand-soft: #e6f4f2;
+  --border: #e5e7eb;
+  --radius: 10px;
+}
 
-  <main>
-    <img src="cover.jpg" alt="معاذ صلاح الدين فرج" class="cover">
-    <input type="search" id="search" class="search" placeholder="ابحث باسم الملف أو المادة أو المحاضر…" autocomplete="off">
-    <section id="view" aria-live="polite"></section>
-  </main>
+* { box-sizing: border-box; }
 
-  <footer>
-    <a id="report-link" href="#" target="_blank" rel="noopener">أرسل ملفاً جديداً أو أبلغ عن خطأ</a>
-  </footer>
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  background: var(--bg);
+  color: var(--text);
+}
 
-  <script src="app.js" defer></script>
-</body>
-</html>
+a { color: var(--brand); text-decoration: none; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--brand);
+  color: #fff;
+}
+.brand { color: #fff; font-weight: 700; font-family: "Cairo", sans-serif; }
+.nav-link { color: #fff; font-size: .95rem; font-family: "Noto Sans Arabic", sans-serif; }
+
+main { max-width: 900px; margin: 0 auto; padding: 14px; }
+
+.cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-bottom: 14px;
+}
+
+.search {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  font-family: "Noto Sans Arabic", sans-serif;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+.search:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); }
+
+h2 { font-size: 1.2rem; margin: 22px 0 10px; font-family: "Cairo", sans-serif; font-weight: 700; }
+h3 { margin: 0 0 4px; font-size: 1.05rem; font-family: "Cairo", sans-serif; font-weight: 600; }
+h4 { margin: 0 0 2px; font-size: 1rem; font-family: "Cairo", sans-serif; font-weight: 600; }
+
+.grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.card {
+  display: block;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+}
+.card:hover { border-color: var(--brand); }
+
+.list { display: grid; gap: 10px; }
+
+.file {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.file-main { flex: 1 1 220px; min-width: 0; }
+.file-actions { display: flex; gap: 8px; }
+
+.btn {
+  padding: 6px 12px;
+  border: 1px solid var(--brand);
+  border-radius: 8px;
+  color: var(--brand);
+  background: #fff;
+  font: inherit;
+  font-family: "Noto Sans Arabic", sans-serif;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.btn.primary { background: var(--brand); color: #fff; }
+
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: .78rem;
+  font-family: "Noto Sans Arabic", sans-serif;
+}
+.badge.soft { background: #f3f4f6; color: var(--muted); }
+
+.meta { margin: 2px 0; color: var(--muted); font-size: .88rem; }
+.crumbs { font-size: .9rem; color: var(--muted); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+.tab {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text);
+  font-size: .92rem;
+  font-family: "Noto Sans Arabic", sans-serif;
+}
+.tab.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+.empty, .loading { padding: 20px 0; text-align: center; color: var(--muted); }
+
+footer { padding: 20px; text-align: center; }
+footer a { font-size: .95rem; }
+
+@media (min-width: 600px) {
+  body { font-size: 17px; }
+}
