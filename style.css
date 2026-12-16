@@ -13,7 +13,7 @@
 
 body {
   margin: 0;
-  font-family: Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-family: "IBM Plex Sans Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
   font-size: 16px;
   line-height: 1.7;
   background: var(--bg);
@@ -34,8 +34,8 @@ a { color: var(--brand); text-decoration: none; }
   background: var(--brand);
   color: #fff;
 }
-.brand { color: #fff; font-weight: 700; }
-.nav-link { color: #fff; font-size: .95rem; }
+.brand { color: #fff; font-weight: 700; font-family: "Cairo", sans-serif; }
+.nav-link { color: #fff; font-size: .95rem; font-family: "Noto Sans Arabic", sans-serif; }
 
 main { max-width: 900px; margin: 0 auto; padding: 14px; }
 
@@ -51,15 +51,16 @@ main { max-width: 900px; margin: 0 auto; padding: 14px; }
   width: 100%;
   padding: 12px 14px;
   font: inherit;
+  font-family: "Noto Sans Arabic", sans-serif;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: #fff;
 }
 .search:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); }
 
-h2 { font-size: 1.2rem; margin: 22px 0 10px; }
-h3 { margin: 0 0 4px; font-size: 1.05rem; }
-h4 { margin: 0 0 2px; font-size: 1rem; }
+h2 { font-size: 1.2rem; margin: 22px 0 10px; font-family: "Cairo", sans-serif; font-weight: 700; }
+h3 { margin: 0 0 4px; font-size: 1.05rem; font-family: "Cairo", sans-serif; font-weight: 600; }
+h4 { margin: 0 0 2px; font-size: 1rem; font-family: "Cairo", sans-serif; font-weight: 600; }
 
 .grid {
   display: grid;
@@ -100,6 +101,7 @@ h4 { margin: 0 0 2px; font-size: 1rem; }
   color: var(--brand);
   background: #fff;
   font: inherit;
+  font-family: "Noto Sans Arabic", sans-serif;
   font-size: .9rem;
   cursor: pointer;
 }
@@ -112,6 +114,7 @@ h4 { margin: 0 0 2px; font-size: 1rem; }
   background: var(--brand-soft);
   color: var(--brand);
   font-size: .78rem;
+  font-family: "Noto Sans Arabic", sans-serif;
 }
 .badge.soft { background: #f3f4f6; color: var(--muted); }
 
@@ -126,6 +129,7 @@ h4 { margin: 0 0 2px; font-size: 1rem; }
   background: #fff;
   color: var(--text);
   font-size: .92rem;
+  font-family: "Noto Sans Arabic", sans-serif;
 }
 .tab.active { background: var(--brand); border-color: var(--brand); color: #fff; }
 
